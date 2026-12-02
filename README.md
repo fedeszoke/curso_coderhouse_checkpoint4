@@ -2,6 +2,9 @@
 Integraciones Avanzadas e Interconexión de Sistemas
 
 Credenciales:
+
+<img width="1010" height="641" alt="image" src="https://github.com/user-attachments/assets/edf302a5-55b9-4b53-bf4e-0602255f3208" />
+
 Hubspot:
 <img width="1089" height="623" alt="image" src="https://github.com/user-attachments/assets/46002ac7-eee5-45df-997f-797f7cddf767" />
 
